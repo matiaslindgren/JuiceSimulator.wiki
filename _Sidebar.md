@@ -1,2 +1,3 @@
-[](Home.md)
-* [Chapter 2](Design/Introduction.md)
+[Home](Home.md)
+[Design](Design/Introduction.md)
+* [Introduction](Design/Introduction.md)
