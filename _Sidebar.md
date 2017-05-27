@@ -1,3 +1,2 @@
-[Home](Home.md)
-[Design](Design/Introduction.md)
+**Design**
 * [Introduction](Design/Introduction.md)
